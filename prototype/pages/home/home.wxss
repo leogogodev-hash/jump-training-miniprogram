@@ -1,0 +1,25 @@
+.home{padding-top:40rpx}
+.brand-row{display:flex;align-items:center;gap:18rpx}
+.brand-icon{width:112rpx;height:112rpx;border-radius:28rpx;flex:none}
+.eyebrow{font-size:25rpx;color:#786090}
+.hero-title{font-size:58rpx;font-weight:600;margin:12rpx 0}
+.date{color:#796c7e;font-size:25rpx;margin:22rpx 0 42rpx}
+.section-title{font-size:32rpx;font-weight:600;margin-bottom:18rpx}
+.sport-card{display:flex;justify-content:space-between;align-items:center;border-radius:38rpx;padding:38rpx;margin-bottom:18rpx;min-height:160rpx}
+.sport-card.rope{background:#f0eaf6}
+.sport-card.jump{background:#faeadd}
+.sport-name{font-size:43rpx;font-weight:600}
+.sport-sub{font-size:24rpx;color:#786090;margin-top:8rpx}
+.jump .sport-sub{color:#8f5837}
+.card-link{font-size:25rpx;color:#786090;margin-top:26rpx}
+.jump .card-link{color:#8f5837}
+.sport-icon{width:110rpx;height:110rpx;line-height:110rpx;text-align:center;border-radius:30rpx;background:#fffefc;color:#786090;font-size:70rpx}
+.jump .sport-icon{color:#c18359}
+.progress{margin-top:32rpx}
+.progress-title{font-size:28rpx;font-weight:600;margin-bottom:8rpx}
+.progress .row>text{font-size:42rpx;color:#786090}
+.track{display:flex;gap:10rpx;margin-top:22rpx}
+.track-dot{height:12rpx;flex:1;background:#e8e0e9;border-radius:20rpx}
+.track-dot.done{background:#786090}
+.pending{color:#8f5837;font-size:24rpx;padding:15rpx 0}
+.today-status{text-align:center;color:#796c7e;font-size:23rpx;margin:30rpx 0}

@@ -1,0 +1,23 @@
+<view class="container home">
+  <view class="brand-row"><image class="brand-icon" src="/assets/app-icon.png" mode="aspectFit" /><view class="eyebrow">今天也要元气满满 ✨</view></view>
+  <view class="hero-title">跳跳打卡</view>
+  <view class="sub">记录每一次努力，看见每天的进步</view>
+  <view class="date">{{date}}</view>
+
+  <view class="section-title">今天练什么？</view>
+  <view class="sport-card rope" bindtap="goRope">
+    <view><view class="sport-name">跳绳</view><view class="sport-sub">计时长 · 记次数</view><view class="card-link">开始记录 ↗</view></view>
+    <view class="sport-icon">◷</view>
+  </view>
+  <view class="sport-card jump" bindtap="goJump">
+    <view><view class="sport-name">跳远</view><view class="sport-sub">量距离 · 记成绩</view><view class="card-link">开始记录 ↗</view></view>
+    <view class="sport-icon">↗</view>
+  </view>
+
+  <view class="card progress" bindtap="goTrend">
+    <view class="row"><view><view class="progress-title">本周已打卡 {{weekDays}} 天</view><view class="sub">每一点进步都值得记录</view></view><text>›</text></view>
+    <view class="track"><view wx:for="{{weekMarks}}" wx:key="date" class="track-dot {{item.done?'done':''}}"></view></view>
+  </view>
+  <view wx:if="{{pending}}" class="pending" bindtap="goHistory">{{pending}} 次记录待补日期　›</view>
+  <view class="today-status">今日已记录：跳绳 {{ropeToday}} 组 · 跳远 {{jumpToday}} 组</view>
+</view>

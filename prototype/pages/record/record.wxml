@@ -1,0 +1,70 @@
+<view class="screen">
+  <view class="sport-tabs">
+    <view class="sport-tab {{sport==='rope'?'active':''}}" data-sport="rope" bindtap="switchSport">跳绳 <text wx:if="{{ropeCount}}">{{ropeCount}}组</text></view>
+    <view class="sport-tab {{sport==='jump'?'active':''}}" data-sport="jump" bindtap="switchSport">跳远 <text wx:if="{{jumpCount}}">{{jumpCount}}组</text></view>
+  </view>
+
+  <picker mode="date" value="{{date||today}}" bindchange="onDateChange">
+    <view class="date-row"><text>训练日期</text><text class="date-value">{{date||'待补'}} ›</text></view>
+  </picker>
+
+  <view wx:if="{{sport==='rope'}}" class="duration-panel">
+    <view class="row"><text>每组计时</text><text class="muted">也可以单独改时长</text></view>
+    <view class="duration-options">
+      <view wx:for="{{presets}}" wx:key="*this" class="duration-chip {{defaultDuration===item?'active':''}}" data-seconds="{{item}}" bindtap="chooseDuration">{{item}}秒</view>
+      <view class="duration-chip {{customOpen?'active':''}}" bindtap="toggleCustom">自定义</view>
+    </view>
+    <view wx:if="{{customOpen}}" class="custom-row">
+      <input type="number" placeholder="输入秒数 1–3600" value="{{customInput}}" bindinput="onCustomInput" />
+      <button class="small-button" bindtap="applyCustom">确定</button>
+    </view>
+    <view class="timer-row">
+      <text class="timer-icon">◷</text><text class="timer-text">{{timerText}}</text>
+      <button class="timer-button" bindtap="toggleTimer">{{running?'暂停':timer===0?'再来一次':'开始计时'}}</button>
+      <button class="timer-reset" bindtap="resetTimer">↺</button>
+    </view>
+    <view class="sound-heading"><text>🔔 时间到响什么？</text><text class="muted">点击选择并试听</text></view>
+    <view class="sound-options">
+      <view wx:for="{{sounds}}" wx:key="id" class="sound-option {{soundId===item.id?'selected':''}}" data-id="{{item.id}}" bindtap="selectFinishSound">
+        <text class="sound-emoji">{{item.emoji}}</text><text>{{item.name}}</text><text class="sound-check">{{soundId===item.id?'✓':'▶'}}</text>
+      </view>
+    </view>
+    <view class="muted duration-note">选择后用于空白组和新组，已填成绩保留原时长</view>
+  </view>
+
+  <view wx:for="{{activeRows}}" wx:key="index" class="group-card">
+    <view class="group-head">
+      <text><text class="group-number">{{index+1}}</text> 第{{index+1}}组</text>
+      <text wx:if="{{index<3}}" class="muted">{{sport==='rope'?'记录每一次努力':'距离单位：厘米'}}</text>
+      <text wx:else class="remove" data-index="{{index}}" bindtap="removeGroup">移除</text>
+    </view>
+    <view class="group-fields">
+      <view class="field">
+        <text class="field-label">{{sport==='rope'?'跳绳次数（次）':'跳远距离（厘米）'}}</text>
+        <input class="field-input" type="{{sport==='rope'?'number':'digit'}}" placeholder="填成绩" value="{{sport==='rope'?item.count:item.cm}}" data-index="{{index}}" bindinput="editValue" />
+      </view>
+      <view wx:if="{{sport==='rope'}}" class="field seconds-field">
+        <text class="field-label">时长（秒）</text>
+        <input class="field-input {{item.count!==''&&item.seconds===''?'needs-info':''}}" type="number" placeholder="待补" value="{{item.seconds}}" data-index="{{index}}" bindinput="editSeconds" />
+      </view>
+    </view>
+  </view>
+
+  <button class="add-group" bindtap="addGroup">＋ 添加一组</button>
+  <view class="save-area">
+    <view class="muted progress">已填 {{sport==='rope'?ropeCount:jumpCount}} / {{activeRows.length}} 组</view>
+    <view wx:if="{{error}}" class="error">{{error}}</view>
+    <button class="main-button" bindtap="save">保存本次记录 ✓</button>
+  </view>
+
+  <view wx:if="{{saved}}" class="modal-shade">
+    <view class="saved-sheet">
+      <view class="saved-symbol">✓</view>
+      <view class="saved-title">今天的努力，记好啦</view>
+      <view class="muted saved-detail">跳绳 {{ropeCount}} 组 · 跳远 {{jumpCount}} 组{{date?'':' · 日期待补'}}</view>
+      <button class="main-button" bindtap="viewTrend">查看趋势 →</button>
+      <button class="secondary-button" bindtap="otherSport">继续记录{{sport==='rope'?'跳远':'跳绳'}}</button>
+      <view class="text-button" bindtap="closeSaved">返回首页</view>
+    </view>
+  </view>
+</view>

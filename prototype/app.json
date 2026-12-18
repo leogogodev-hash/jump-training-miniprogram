@@ -1,0 +1,26 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/record/record",
+    "pages/trend/trend",
+    "pages/history/history"
+  ],
+  "window": {
+    "navigationBarTitleText": "跳跳打卡",
+    "navigationBarBackgroundColor": "#FFF9F2",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#FFF9F2"
+  },
+  "style": "v2",
+  "tabBar": {
+    "color": "#796c7e",
+    "selectedColor": "#786090",
+    "backgroundColor": "#fffefc",
+    "list": [
+      { "pagePath": "pages/home/home", "text": "打卡" },
+      { "pagePath": "pages/trend/trend", "text": "趋势" },
+      { "pagePath": "pages/history/history", "text": "记录" }
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}

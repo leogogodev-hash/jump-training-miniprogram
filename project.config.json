@@ -1,0 +1,6 @@
+{
+  "description": "跳神打卡开源演示",
+  "compileType": "miniprogram",
+  "miniprogramRoot": "prototype/",
+  "appid": "touristappid"
+}

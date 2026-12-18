@@ -1,0 +1,24 @@
+.history{padding-top:38rpx}
+.page-title{font-size:50rpx;font-weight:600}
+.history-subline{display:flex;justify-content:space-between;align-items:center;gap:12rpx;margin:12rpx 0 28rpx}
+.intro{font-size:22rpx;line-height:1.4}
+.backup-entry{flex:none;font-size:23rpx;color:#786090;padding:8rpx 0}
+.backup-card{background:#f1eaf6;border:2rpx solid #e7dbef;border-radius:28rpx;padding:28rpx;margin-bottom:28rpx}
+.backup-title{font-size:30rpx;font-weight:600;color:#5e4777}
+.backup-tip{font-size:23rpx;line-height:1.55;color:#796c7e;margin-top:10rpx}
+.backup-actions{display:flex;gap:16rpx;margin-top:22rpx}
+.backup-button{flex:1;margin:0;background:#786090;color:#fff;font-size:25rpx;border-radius:16rpx}
+.backup-import{background:#fffefc;color:#786090;border:2rpx solid #d7c7e2}
+.backup-note{font-size:21rpx;color:#8f5837;margin-top:16rpx}
+.record-card{background:#fffefc;border:2rpx solid #e8e0e9;border-radius:28rpx;padding:30rpx;margin-bottom:18rpx}
+.record-head{display:flex;justify-content:space-between;align-items:center;font-size:30rpx;font-weight:600;margin-bottom:24rpx}
+.badge{background:#faeadd;color:#8f5837;border-radius:9rpx;padding:8rpx 12rpx;font-size:20rpx}
+.record-line{display:flex;gap:20rpx;font-size:24rpx;line-height:1.6;margin-bottom:12rpx}
+.record-line text:first-child{width:76rpx;flex:none;color:#796c7e}
+.record-line text:last-child{flex:1;word-break:break-all}
+.record-foot{border-top:2rpx solid #f0eaf6;margin-top:22rpx;padding-top:18rpx;display:flex;justify-content:space-between;color:#796c7e;font-size:23rpx}
+.record-foot text:last-child{color:#786090}
+.empty{text-align:center;padding:70rpx 30rpx}
+.empty-icon{color:#786090;font-size:70rpx}
+.empty .sub{margin:16rpx 0}
+.start{background:#7c6298;color:white;border-radius:18rpx}

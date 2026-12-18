@@ -1,0 +1,23 @@
+.trend{padding-top:38rpx}
+.page-title{font-size:50rpx;font-weight:600}
+.intro{margin:12rpx 0 28rpx}
+.sport-tabs{display:flex;background:#f0eaf6;border-radius:24rpx;padding:7rpx;gap:7rpx}
+.sport-tab{flex:1;text-align:center;padding:19rpx;border-radius:18rpx;color:#796c7e}
+.sport-tab.active{background:#fffefc;color:#786090;font-weight:600}
+.periods{display:flex;gap:5rpx;margin:24rpx 0}
+.period{flex:1;text-align:center;padding:17rpx 2rpx;border-radius:13rpx;font-size:22rpx;color:#796c7e}
+.period.active{background:#f0eaf6;color:#786090;font-weight:600}
+.duration-filter{display:flex;justify-content:space-between;padding:19rpx 6rpx;font-size:23rpx;color:#796c7e}
+.duration-filter text:last-child{background:#fffefc;border:2rpx solid #e8e0e9;border-radius:14rpx;padding:12rpx;color:#786090}
+.chart-card{background:#fffefc;border:2rpx solid #e8e0e9;border-radius:30rpx;padding:24rpx 20rpx}
+.chart-head{display:flex;justify-content:space-between;font-weight:600;font-size:28rpx}
+.badge{background:#faeadd;color:#8f5837;border-radius:9rpx;padding:7rpx 11rpx;font-size:20rpx}
+.chart{width:100%;height:400rpx;margin-top:16rpx}
+.legend{display:flex;justify-content:center;gap:30rpx;color:#796c7e;font-size:22rpx}
+.legend text:first-child{color:#786090}.legend text:last-child{color:#c18359}
+.empty{text-align:center;padding:75rpx 0;color:#796c7e}
+.empty .sub{margin-top:10rpx}
+.stats{display:flex;gap:18rpx;margin:22rpx 0}
+.stat{background:#fffefc;border-radius:24rpx;padding:24rpx;flex:1;font-size:42rpx}
+.stat .sub{font-size:22rpx;margin-bottom:10rpx}.stat text{font-size:22rpx;color:#796c7e}
+.footnote{color:#796c7e;font-size:22rpx;line-height:1.6}

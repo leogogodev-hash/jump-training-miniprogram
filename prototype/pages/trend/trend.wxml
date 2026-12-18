@@ -1,0 +1,27 @@
+<view class="container trend">
+  <view class="page-title">看见小小进步</view>
+  <view class="sub intro">每一组认真，都算数</view>
+  <view class="sport-tabs">
+    <view class="sport-tab {{sport==='rope'?'active':''}}" data-sport="rope" bindtap="switchSport">跳绳</view>
+    <view class="sport-tab {{sport==='jump'?'active':''}}" data-sport="jump" bindtap="switchSport">跳远</view>
+  </view>
+  <view class="periods">
+    <view wx:for="{{periods}}" wx:key="key" class="period {{period===item.key?'active':''}}" data-period="{{item.key}}" bindtap="switchPeriod">{{item.label}}</view>
+  </view>
+  <picker wx:if="{{sport==='rope'}}" range="{{durations}}" range-key="label" value="{{durationIndex}}" bindchange="changeDuration">
+    <view class="duration-filter"><text>按跳绳时长查看</text><text>{{durations[durationIndex].label}}成绩 ⌄</text></view>
+  </picker>
+  <view class="chart-card">
+    <view class="chart-head"><text>{{period==='recent'?'最近记录':period==='month'?'本月趋势':period==='quarter'?'本季度趋势':period==='half'?'本半年趋势':'全年趋势'}}</text><text class="badge" wx:if="{{demo}}">界面示例</text></view>
+    <view wx:if="{{hasData}}">
+      <canvas id="trend-chart" canvas-id="trendChart" class="chart"></canvas>
+      <view class="legend"><text>━ 平均成绩</text><text>━ 最好成绩</text></view>
+    </view>
+    <view wx:else class="empty">还没有这类成绩<view class="sub">记录后会自动生成趋势</view></view>
+  </view>
+  <view class="stats">
+    <view class="stat"><view class="sub">{{demo?'示例平均':'已录平均'}}</view><view>{{avg}} <text>{{unit}}</text></view></view>
+    <view class="stat"><view class="sub">{{demo?'示例最好':'已录最好'}}</view><view>{{best}} <text>{{unit}}</text></view></view>
+  </view>
+  <view class="footnote">{{demo?'这里是图表样式示例。当前筛选有真实记录后会自动显示。':sport==='rope'&&duration==='unknown'?'时长待补的原始次数仅供查看，补齐后可按相同时长比较。':'按所选周期的有效组计算平均与最好成绩，空白组不计入。'}}</view>
+</view>

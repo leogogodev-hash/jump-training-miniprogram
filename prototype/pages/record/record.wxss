@@ -1,0 +1,50 @@
+.screen{padding:28rpx 30rpx 70rpx}
+.sport-tabs{display:flex;background:#f0eaf6;border-radius:24rpx;padding:7rpx;gap:7rpx}
+.sport-tab{flex:1;text-align:center;padding:20rpx 8rpx;border-radius:18rpx;color:#75667e;font-size:29rpx}
+.sport-tab.active{background:#fffefc;color:#786090;font-weight:600;box-shadow:0 4rpx 10rpx #47315612}
+.sport-tab text{font-size:21rpx;margin-left:8rpx}
+.date-row{display:flex;justify-content:space-between;align-items:center;margin:24rpx 0;padding:22rpx 6rpx;font-size:25rpx}
+.date-value{background:#fffefc;border:2rpx solid #e8e0e9;border-radius:14rpx;padding:13rpx 20rpx;color:#786090}
+.duration-panel{background:#f0eaf6;border-radius:26rpx;padding:22rpx;margin-bottom:22rpx}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12rpx;font-size:25rpx}
+.muted{color:#796c7e;font-size:22rpx;line-height:1.5}
+.duration-options{display:flex;gap:8rpx;margin:18rpx 0;flex-wrap:wrap}
+.duration-chip{flex:1;min-width:105rpx;text-align:center;padding:16rpx 4rpx;background:#fffefc;border:2rpx solid #e8e0e9;border-radius:18rpx;font-size:23rpx}
+.duration-chip.active{background:#7c6298;color:#fff;border-color:#7c6298}
+.custom-row{display:flex;gap:12rpx;margin-bottom:16rpx}
+.custom-row input{background:#fffefc;border-radius:16rpx;padding:12rpx 16rpx;flex:1;height:62rpx}
+.small-button{background:#7c6298;color:#fff;margin:0;font-size:24rpx;padding:0 22rpx;height:74rpx;line-height:74rpx;border-radius:16rpx}
+.timer-row{display:flex;align-items:center;gap:12rpx;background:#fffefc;border-radius:20rpx;padding:12rpx}
+.timer-icon{font-size:38rpx;color:#786090}
+.timer-text{font-size:43rpx;color:#786090;font-variant-numeric:tabular-nums;margin-right:auto}
+.timer-button,.timer-reset{background:#f0eaf6;color:#4b3c57;margin:0;border-radius:15rpx;font-size:22rpx;height:68rpx;line-height:68rpx;padding:0 18rpx}
+.timer-reset{font-size:35rpx;padding:0 14rpx}
+.sound-heading{display:flex;justify-content:space-between;align-items:center;font-size:23rpx;margin:20rpx 3rpx 10rpx}
+.sound-options{display:grid;grid-template-columns:1fr 1fr;gap:10rpx}
+.sound-option{display:flex;align-items:center;gap:8rpx;min-width:0;background:#fffefc;border:2rpx solid #e8e0e9;border-radius:15rpx;padding:13rpx 12rpx;font-size:21rpx;color:#5c4a64}
+.sound-option.selected{border-color:#8a6da3;background:#faf6fe;color:#6e528a;font-weight:600}
+.sound-emoji{font-size:25rpx}
+.sound-check{margin-left:auto;color:#8a6da3}
+.duration-note{margin-top:12rpx}
+.group-card{background:#fffefc;border:2rpx solid #e8e0e9;border-radius:26rpx;padding:23rpx;margin:16rpx 0}
+.group-head{display:flex;align-items:center;justify-content:space-between;gap:12rpx;font-size:25rpx;margin-bottom:18rpx}
+.group-number{display:inline-flex;align-items:center;justify-content:center;width:38rpx;height:38rpx;border-radius:50%;background:#f0eaf6;color:#786090;font-size:22rpx}
+.remove{color:#786090;font-size:23rpx}
+.group-fields{display:flex;gap:14rpx}
+.field{flex:1;min-width:0}
+.seconds-field{flex:0 0 38%}
+.field-label{font-size:22rpx;color:#796c7e}
+.field-input{background:#fbf7f0;border-radius:16rpx;padding:12rpx 16rpx;margin-top:8rpx;height:70rpx;font-size:36rpx}
+.field-input.needs-info{border:2rpx solid #c18359}
+.add-group{background:transparent;border:2rpx dashed #786090;color:#786090;border-radius:22rpx;margin:20rpx 0;font-size:25rpx;height:88rpx;line-height:84rpx}
+.save-area{margin-top:24rpx}
+.progress{text-align:center;margin-bottom:12rpx}
+.error{color:#9e493e;font-size:23rpx;margin:10rpx 0}
+.main-button{background:#7c6298;color:#fff;border-radius:22rpx;font-size:28rpx;height:96rpx;line-height:96rpx}
+.secondary-button{background:#fffefc;border:2rpx solid #e8e0e9;color:#786090;border-radius:20rpx;margin-top:16rpx}
+.modal-shade{position:fixed;inset:0;background:#33234366;display:flex;align-items:flex-end;z-index:10}
+.saved-sheet{width:100%;background:#fffefc;border-radius:36rpx 36rpx 0 0;padding:36rpx 32rpx 55rpx;text-align:center}
+.saved-symbol{width:100rpx;height:100rpx;line-height:100rpx;border-radius:50%;background:#f0eaf6;color:#786090;font-size:54rpx;margin:0 auto 24rpx}
+.saved-title{font-size:36rpx;font-weight:600}
+.saved-detail{margin:12rpx 0 32rpx}
+.text-button{color:#786090;padding:24rpx;font-size:24rpx}
